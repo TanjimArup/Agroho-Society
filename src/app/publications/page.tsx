@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { ExternalLink } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { PUBLICATIONS, type PublicationCategory } from "@/content/publications";
+import { assetPath } from "@/lib/assets";
 
 export default function PublicationsPage() {
   const { locale, t } = useLanguage();
@@ -81,7 +82,7 @@ export default function PublicationsPage() {
                   {item.image && (
                     <div className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-secondary)]">
                       <img
-                        src={item.image}
+                        src={assetPath(item.image)}
                         alt={item.title[locale]}
                         className="h-full w-full object-cover"
                       />

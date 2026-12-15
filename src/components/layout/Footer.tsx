@@ -6,6 +6,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useModal } from "@/context/ModalContext";
 import { PROGRAMS } from "@/content/programs";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { assetPath } from "@/lib/assets";
 
 export function Footer() {
   const { locale, t } = useLanguage();
@@ -19,7 +20,7 @@ export function Footer() {
             <div className="flex items-center gap-3">
               <span className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-[#EAF1EC] ring-1 ring-white/20">
                 <img
-                  src="/images/logo.jpg"
+                  src={assetPath("/images/logo.jpg")}
                   alt=""
                   aria-hidden="true"
                   className="h-full w-full scale-[1.2] object-cover"

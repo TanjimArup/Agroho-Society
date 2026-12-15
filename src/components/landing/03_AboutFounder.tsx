@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { assetPath } from "@/lib/assets";
 
 export function AboutFounderSection() {
   const { locale, t } = useLanguage();
@@ -51,7 +52,7 @@ export function AboutFounderSection() {
             <figure className="space-y-3">
               <div className="aspect-[3/4] w-full overflow-hidden bg-[var(--surface-secondary)]">
                 <img
-                  src="/images/CEO.jpeg"
+                  src={assetPath("/images/CEO.jpeg")}
                   alt={t.landing.aboutFounder.portraitCaption}
                   className="h-full w-full object-cover object-top"
                 />

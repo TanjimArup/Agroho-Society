@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { assetPath } from "@/lib/assets";
 
 export function HeroSection() {
   const { locale, t } = useLanguage();
@@ -11,7 +12,7 @@ export function HeroSection() {
   return (
     <section className="relative flex min-h-[82dvh] w-full items-end overflow-hidden bg-[#0E1C18] lg:min-h-[86dvh]">
       <img
-        src="/images/hero-dhaka-community.JPG"
+        src={assetPath("/images/hero-dhaka-community.JPG")}
         alt={t.landing.hero.mediaCaption}
         className="absolute inset-0 h-full w-full object-cover object-[62%_38%] sm:object-[center_40%]"
       />

@@ -5,13 +5,14 @@ import { ModalProvider } from "@/context/ModalContext";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { VolunteerPartnerModal } from "@/components/modals/VolunteerPartnerModal";
+import { assetPath } from "@/lib/assets";
 
 export const metadata: Metadata = {
   title: "Agroho Society | Grassroots Health, WASH & Inclusive Finance",
   description:
     "A multidisciplinary, Dhaka-based non-profit working across grassroots healthcare, inclusive finance, WASH, and environmental sustainability.",
   icons: {
-    icon: "/images/logo.jpg",
+    icon: assetPath("/images/logo.jpg"),
   },
 };
 

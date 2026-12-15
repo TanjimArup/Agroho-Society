@@ -8,6 +8,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useModal } from "@/context/ModalContext";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assets";
 
 export function Navbar() {
   const { t } = useLanguage();
@@ -64,7 +65,7 @@ export function Navbar() {
             }`}
           >
             <img
-              src="/images/logo.jpg"
+              src={assetPath("/images/logo.jpg")}
               alt=""
               aria-hidden="true"
               className="h-full w-full scale-[1.2] object-cover"

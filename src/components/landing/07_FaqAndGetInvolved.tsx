@@ -8,6 +8,7 @@ import { useModal } from "@/context/ModalContext";
 import { FAQ_ITEMS } from "@/content/faq";
 import { Accordion } from "@/components/ui/Accordion";
 import { Button } from "@/components/ui/Button";
+import { assetPath } from "@/lib/assets";
 
 export function FaqAndGetInvolvedSection() {
   const { locale, t } = useLanguage();
@@ -43,7 +44,7 @@ export function FaqAndGetInvolvedSection() {
             <figure className="space-y-2">
               <div className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-hover)]">
                 <img
-                  src="/images/founder-dhaka-field.JPG"
+                  src={assetPath("/images/founder-dhaka-field.JPG")}
                   alt={t.landing.faqAndInvolved.communityCaption}
                   className="h-full w-full object-cover object-center"
                 />

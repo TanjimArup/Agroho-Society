@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { PROGRAMS, type ProgramStage } from "@/content/programs";
+import { assetPath } from "@/lib/assets";
 
 const STAGE_COLOR: Record<ProgramStage, string> = {
   Programme: "text-[var(--accent)]",
@@ -66,7 +67,7 @@ export default function ProgramsPage() {
           >
             <div className="aspect-[3/2] w-full overflow-hidden bg-[var(--surface-secondary)] md:col-span-5">
               <img
-                src={program.image}
+                src={assetPath(program.image)}
                 alt={program.title[locale]}
                 className="h-full w-full object-cover"
               />

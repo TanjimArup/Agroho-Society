@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
+import { assetPath } from "@/lib/assets";
 
 export default function AboutPage() {
   const { locale, t } = useLanguage();
@@ -28,7 +29,7 @@ export default function AboutPage() {
         <figure className="space-y-2.5 lg:col-span-5">
           <div className="aspect-[3/4] w-full overflow-hidden bg-[var(--surface-secondary)]">
             <img
-              src="/images/CEO.jpeg"
+              src={assetPath("/images/CEO.jpeg")}
               alt={t.landing.aboutFounder.portraitCaption}
               className="h-full w-full object-cover object-top"
             />
@@ -102,7 +103,7 @@ export default function AboutPage() {
       <figure className="space-y-3 border-b border-[var(--border)] pb-12">
         <div className="aspect-[16/9] w-full overflow-hidden bg-[var(--surface-secondary)]">
           <img
-            src="/images/founder-dhaka-field.JPG"
+            src={assetPath("/images/founder-dhaka-field.JPG")}
             alt={t.pages.about.communityCaption}
             className="h-full w-full object-cover object-center"
           />
