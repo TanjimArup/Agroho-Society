@@ -1,0 +1,60 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
+
+export function HeroSection() {
+  const { locale, t } = useLanguage();
+
+  return (
+    <section className="relative flex min-h-[82dvh] w-full items-end overflow-hidden bg-[#0E1C18] lg:min-h-[86dvh]">
+      <img
+        src="/images/hero-dhaka-community.JPG"
+        alt={t.landing.hero.mediaCaption}
+        className="absolute inset-0 h-full w-full object-cover object-[62%_38%] sm:object-[center_40%]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-[65%] bg-gradient-to-t from-[#0E1C18]/92 via-[#0E1C18]/50 to-transparent"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-y-0 left-0 hidden w-[64%] bg-gradient-to-r from-[#0E1C18]/80 via-[#0E1C18]/35 to-transparent sm:block"
+      />
+
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-10 pt-24 sm:px-6 sm:pb-12 lg:px-8 lg:pb-14">
+        <div className="editorial-rise max-w-xl space-y-4 lg:max-w-[36rem]">
+          <h1
+            className={`text-3xl font-bold text-white sm:text-4xl lg:text-[3.125rem] ${
+              locale === "bn"
+                ? "leading-[1.24] tracking-[-0.015em]"
+                : "leading-[1.08] tracking-[-0.025em]"
+            }`}
+          >
+            {t.landing.hero.title}
+          </h1>
+          <p className="max-w-md text-sm leading-relaxed text-[#E3EBE8]/95 sm:text-base">
+            {t.landing.hero.subtitle}
+          </p>
+          <div className="flex flex-wrap items-center gap-3 pt-1">
+            <Link
+              href="/donate"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-sm bg-[#F9F8F6] px-6 text-sm font-medium text-[#0E1C18] transition-colors duration-200 hover:bg-[#EFECE6] sm:text-base"
+            >
+              {t.landing.hero.primaryCta}
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/programs"
+              className="inline-flex h-11 items-center justify-center rounded-sm border border-white/35 bg-[#0E1C18]/35 px-5 text-sm font-medium text-white backdrop-blur-[2px] transition-colors duration-200 hover:bg-white/15 sm:text-base"
+            >
+              {t.landing.hero.secondaryCta}
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

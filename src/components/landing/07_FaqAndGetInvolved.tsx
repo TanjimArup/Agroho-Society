@@ -1,0 +1,74 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import { useLanguage } from "@/context/LanguageContext";
+import { useModal } from "@/context/ModalContext";
+import { FAQ_ITEMS } from "@/content/faq";
+import { Accordion } from "@/components/ui/Accordion";
+import { Button } from "@/components/ui/Button";
+
+export function FaqAndGetInvolvedSection() {
+  const { locale, t } = useLanguage();
+  const { openVolunteerModal } = useModal();
+
+  const accordionItems = FAQ_ITEMS.slice(0, 4).map((item) => ({
+    id: item.id,
+    question: item.question[locale],
+    answer: item.answer[locale],
+  }));
+
+  return (
+    <section className="bg-white py-16 lg:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="space-y-6 lg:col-span-7">
+            <h2 className="text-2xl font-bold tracking-[-0.02em] text-[var(--text-primary)]">
+              {t.landing.faqAndInvolved.heading}
+            </h2>
+            <Accordion items={accordionItems} />
+            <div>
+              <Link
+                href="/faq"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--accent)] hover:underline"
+              >
+                {t.landing.faqAndInvolved.viewAllFaq}
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="space-y-5 rounded-sm border border-[var(--border)] bg-[var(--surface-secondary)] p-6 sm:p-8 lg:col-span-5 lg:self-start">
+            <figure className="space-y-2">
+              <div className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-hover)]">
+                <img
+                  src="/images/founder-dhaka-field.JPG"
+                  alt={t.landing.faqAndInvolved.communityCaption}
+                  className="h-full w-full object-cover object-center"
+                />
+              </div>
+              <figcaption className="text-xs text-[var(--text-muted)]">
+                {t.landing.faqAndInvolved.communityCaption}
+              </figcaption>
+            </figure>
+
+            <div className="space-y-3">
+              <h3 className="text-xl font-bold text-[var(--text-primary)]">
+                {t.landing.faqAndInvolved.involvedTitle}
+              </h3>
+              <p className="text-base leading-relaxed text-[var(--text-muted)]">
+                {t.landing.faqAndInvolved.subtitle}
+              </p>
+              <div className="pt-1">
+                <Button size="lg" className="w-full" onClick={openVolunteerModal}>
+                  {t.landing.faqAndInvolved.involvedCta}
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

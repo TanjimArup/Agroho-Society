@@ -1,0 +1,225 @@
+{
+  "brand": {
+    "name": "Agroho Society",
+    "shortTagline": "Grassroots health, WASH, and inclusive finance in Bangladesh",
+    "headquarters": "Shyamoli, Dhaka, Bangladesh",
+    "founderLabel": "Founder & CEO: ATM Ridwanul Haque",
+    "founderPortfolioUrl": "https://atmridwanulhaque.com"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "programs": "Programs",
+    "publications": "Publications & Media",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "getInvolved": "Get Involved",
+    "donate": "Donate",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "footer": {
+    "missionSummary": "Established in 2018 in Dhaka, Agroho Society is a multidisciplinary non-profit advancing grassroots healthcare, WASH, soft microfinance, and women-led circular enterprise.",
+    "navigationHeading": "Explore",
+    "programsHeading": "Core Programs",
+    "contactHeading": "Dhaka Office",
+    "addressPlaceholder": "13/15, 3rd Floor, Road No 2, Shyamoli, Dhaka 1207, Bangladesh",
+    "emailPlaceholder": "hello.agroho@gmail.com",
+    "phonePlaceholder": "0241025895",
+    "registrationPlaceholder": "Est. 2018 · Dhaka, Bangladesh",
+    "getInvolvedLink": "Volunteer or Partner",
+    "donateLink": "Support Our Work",
+    "copyright": "Agroho Society. All rights reserved.",
+    "languageLabel": "Language"
+  },
+  "landing": {
+    "hero": {
+      "title": "Community health, clean water, and dignified livelihoods.",
+      "subtitle": "Grassroots care, WASH, welfare finance, and women-led enterprise across Dhaka and Bangladesh.",
+      "primaryCta": "Donate",
+      "secondaryCta": "Explore Programs",
+      "mediaCaption": "Community artisan and livelihood outreach in Bangladesh"
+    },
+    "metrics": {
+      "heading": "Field reach and baseline",
+      "items": [
+        { "label": "Founded in Dhaka", "value": "2018" },
+        { "label": "Core programmes", "value": "4" },
+        { "label": "Staff & volunteers", "value": "50+" },
+        { "label": "Districts leadership reach", "value": "63 / 64" }
+      ]
+    },
+    "aboutFounder": {
+      "heading": "Grounded in local trust and practical solidarity",
+      "description": "Founded in 2018 in Dhaka by ATM Ridwanul Haque—bringing 15+ years of development leadership across BRAC WASH and global forums—Agroho Society unites award-winning mobile clinics, clean water, soft microfinance, and women-led circularity.",
+      "cta": "Read our story",
+      "portraitCaption": "ATM Ridwanul Haque — Founder & CEO, Agroho Society"
+    },
+    "programs": {
+      "heading": "Four thematic pillars",
+      "subtitle": "Select an initiative to review its stage, community focus, and verified field scope.",
+      "viewAll": "All programs",
+      "exploreCta": "View program details"
+    },
+    "calculator": {
+      "heading": "Estimate your contribution's field impact",
+      "subtitle": "Illustrative estimates by currency, giving cadence, and programme focus before direct contribution.",
+      "frequencyOneTime": "One-Time",
+      "frequencyMonthly": "Monthly",
+      "amountLabel": "Contribution amount",
+      "programLabel": "Program designation",
+      "allPrograms": "Where most needed",
+      "impactSummaryLabel": "Illustrative impact estimates",
+      "clinicVisitsLabel": "Mobile clinic visits",
+      "hygieneKitsLabel": "MHM & hygiene kits",
+      "waterDaysLabel": "Clean water access days",
+      "proceedCta": "Continue to Donate"
+    },
+    "publications": {
+      "heading": "Publications, press, and research",
+      "subtitle": "Published op-eds, media coverage, and WASH research papers.",
+      "viewAll": "Browse Publications & Media"
+    },
+    "faqAndInvolved": {
+      "heading": "Questions and collaboration",
+      "subtitle": "Collaborate as an individual volunteer, corporate CSR sponsor, or institutional NGO partner.",
+      "viewAllFaq": "Read all FAQs",
+      "involvedTitle": "Partner or volunteer with us",
+      "involvedCta": "Open Get Involved Form",
+      "communityCaption": "Community outreach and Citizen Scientists cohort at Gonoshasthaya PHA, Savar"
+    }
+  },
+  "modal": {
+    "title": "Get Involved with Agroho Society",
+    "subtitle": "Choose how you would like to collaborate with our team in Dhaka.",
+    "stepLabel": "Step",
+    "ofLabel": "of",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit Inquiry",
+    "close": "Close",
+    "roles": {
+      "volunteer": "Individual Volunteer",
+      "csr": "Corporate Sponsor / CSR",
+      "partner": "Institutional / NGO Partner"
+    },
+    "roleDescriptions": {
+      "volunteer": "Contribute medical, WASH, research, or field coordination skills.",
+      "csr": "Sponsor mobile clinics, factory WASH kits, or circular enterprise cohorts.",
+      "partner": "Collaborate on joint research, funding, or community delivery."
+    },
+    "fields": {
+      "scopeLabel": "Role details & availability",
+      "volunteerPlaceholder": "Share your background, skills, and preferred schedule...",
+      "orgPlaceholder": "Organization name, focus area, and proposed partnership scope...",
+      "nameLabel": "Full name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.org",
+      "phoneLabel": "Phone (optional)",
+      "phonePlaceholder": "0241025895"
+    },
+    "confirmationTitle": "Inquiry received",
+    "confirmationBody": "Thank you for stepping forward. You can also reach our team directly at hello.agroho@gmail.com."
+  },
+  "pages": {
+    "about": {
+      "title": "About Agroho Society",
+      "subtitle": "Founded in 2018 in Dhaka, advancing development that protects dignity, fosters self-reliance, and builds possibility.",
+      "storyHeading": "Our story & milestones",
+      "storyPlaceholder": "Founded in 2018 in Dhaka by ATM Ridwanul Haque, Agroho Society integrates grassroots healthcare, WASH, ethical microfinance, and environmental circularity rather than isolated short-term fixes.",
+      "milestones": [
+        "Launched the award-winning Mobile Hospital Program for garment (RMG) workers across Dhaka, Gazipur, and Narayanganj (Silver & Bronze Awards, Bangladesh Brand Forum).",
+        "Delivered Clean Water & WASH projects for textile workers and communities facing industrial water pollution, including Citizen Scientist training with Drip by Drip.",
+        "Implemented Menstrual Hygiene Management (MHM) education, product distribution, and community mobilization.",
+        "Initiated Plastic-Waste Recycling & Women's Entrepreneurship alongside field piloting of Soft Microfinance in Rupganj, Narayanganj."
+      ],
+      "partnersHeading": "Collaborations & sector coordination",
+      "partnersBody": "Strategic partnerships with Drip by Drip, ACI Bangladesh, Unilever, and Stanley Stella, alongside broader WASH and development coordination with charity: water, IRC, World Toilet Organization, LIXIL, UNICEF, and iDE.",
+      "communityCaption": "Agroho Society community outreach and partner cohort at Gonoshasthaya PHA, Savar.",
+      "founderHeading": "Founder & CEO",
+      "founderBioPlaceholder": "ATM Ridwanul Haque is a development practitioner with 15+ years of experience in project design, implementation, and MEL across poverty alleviation, WASH, microfinance, women's empowerment, SME development, humanitarian aid, and public health. Previously, he served as Project Lead (BRAC WASH Programme, 2013–2017, funded by charity: water) and Senior Sector Specialist (BRAC WASH in Rural Areas, 2010–2012, funded by DFAT and DFID).",
+      "founderEducationHeading": "Education & global representation",
+      "founderEducation": [
+        "Master of Development Studies (MDS) — High Distinction, BRAC University (2018)",
+        "Master of Business Administration (MBA) — Admission Topper, MIST, Bangladesh University of Professionals (2010)",
+        "Bachelor of Social Science (Honors) — University Scholarship, Jahangirnagar University (2008)"
+      ],
+      "founderForums": "Represented Bangladesh and Agroho Society at international forums in Thailand (2022), India (2017 & 2019), Sweden (World Water Week, 2018), Sri Lanka (2016), and Malaysia (World Toilet Organization Congress, 2015).",
+      "governanceHeading": "Governance & transparency",
+      "governancePlaceholder": "Established in 2018 in Dhaka, Bangladesh with a team of 50+ multidisciplinary staff and volunteers. Formal NGO registration credentials, annual audit disclosures, and a transparency fund-allocation hub will be published here."
+    },
+    "programs": {
+      "title": "Programs & Initiatives",
+      "subtitle": "Mobile Hospitals, WASH, Soft Microfinance, and Women-Led Enterprise & Circularity.",
+      "allStages": "All stages",
+      "fundCta": "Support This Programme",
+      "backToPrograms": "Back to all programs",
+      "detailOverviewHeading": "Programme overview",
+      "targetCommunitiesHeading": "Target communities",
+      "detailScopeHeading": "Field scope & deliverables",
+      "recognitionHeading": "Recognition & partnerships",
+      "detailScopePlaceholder": "Verified beneficiary counts, Dhaka/RMG cluster coverage, and partner details."
+    },
+    "publications": {
+      "title": "Publications & Media",
+      "subtitle": "Published op-eds, national press features, and WASH research papers.",
+      "searchPlaceholder": "Search publications by keyword...",
+      "emptyState": "No matching publications found.",
+      "readMore": "Read article",
+      "tabs": {
+        "all": "All",
+        "news": "News & Press",
+        "blog": "Opinion & Essays",
+        "pdf": "Publications & Research (PDF)"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Answers on our Dhaka operations, four programmes, donations, and collaboration.",
+      "searchPlaceholder": "Filter questions...",
+      "emptyState": "No questions match your search."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "subtitle": "Connect with our Shyamoli, Dhaka office or submit a categorized inquiry.",
+      "categoryLabel": "Inquiry category",
+      "categories": [
+        "General Inquiry",
+        "Program Collaboration",
+        "Media & Press",
+        "Donations & Transparency"
+      ],
+      "namePlaceholder": "Full name",
+      "emailPlaceholder": "Email address",
+      "messagePlaceholder": "Write your message...",
+      "sendCta": "Send Message",
+      "sentBanner": "Message preview recorded. You can also email hello.agroho@gmail.com directly.",
+      "officeTitle": "Dhaka Headquarters",
+      "mapPlaceholder": "View Shyamoli, Dhaka 1207 on Google Maps",
+      "openModalCta": "Volunteer or Partner With Us"
+    },
+    "donate": {
+      "title": "Donate to Agroho Society",
+      "subtitle": "Direct bank transfer details and receipt submission are being prepared.",
+      "emptyTitle": "Direct Bank Transfer & Receipt Upload Coming Soon",
+      "emptyBody": "We are not integrating SSLCommerz right now. Instead, our official bank account details will be published here shortly so donors can choose a cause, complete a transfer, and upload their payment receipt—routed directly to hello.agroho@gmail.com.",
+      "emptyContactNote": "For immediate donor inquiries or institutional grants, please reach us directly:",
+      "exploreProgramsCta": "Explore Our Programs",
+      "contactUsCta": "Contact Dhaka Office",
+      "modeALabel": "Direct Bank Transfer & Mobile Financial Services",
+      "modeABadge": "Launch Default (Mode A)",
+      "modeBLabel": "Online Payment Gateway Adapters",
+      "modeBBadge": "Adapter Ready (Mode B)",
+      "modeBDescription": "Clean interfaces prepared for future gateway integration.",
+      "pledgeName": "Donor name",
+      "pledgeEmail": "Email address",
+      "pledgePhone": "Phone number (optional)",
+      "pledgeChannel": "Payment channel",
+      "pledgeTxRef": "Transaction ID / Reference",
+      "pledgeSubmit": "Submit Donation Pledge",
+      "testSslcommerz": "Preview SSLCommerz Adapter (BDT)",
+      "testStripe": "Preview Stripe Adapter (USD / EUR / GBP)"
+    }
+  }
+}
