@@ -5,7 +5,7 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 const SURFACE_CLASSES = {
-  default: "bg-white border border-[var(--border)]",
+  default: "bg-[var(--surface-primary)] border border-[var(--border)]",
   muted: "bg-[var(--surface-secondary)] border border-[var(--border)]",
   clean: "bg-transparent",
 };

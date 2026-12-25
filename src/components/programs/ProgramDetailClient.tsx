@@ -100,21 +100,25 @@ export function ProgramDetailClient({ slug }: { slug: string }) {
         </div>
       </div>
 
-      {program.secondaryImage && (
-        <figure className="space-y-2.5">
-          <div className="aspect-[16/9] w-full overflow-hidden bg-[var(--surface-secondary)]">
-            <img
-              src={assetPath(program.secondaryImage)}
-              alt={program.secondaryCaption?.[locale] ?? program.title[locale]}
-              className="h-full w-full object-cover"
-            />
-          </div>
-          {program.secondaryCaption && (
-            <figcaption className="text-sm text-[var(--text-muted)]">
-              {program.secondaryCaption[locale]}
-            </figcaption>
-          )}
-        </figure>
+      {program.gallery && program.gallery.length > 1 && (
+        <div
+          className={`grid gap-6 ${
+            program.gallery.length - 1 >= 2 ? "sm:grid-cols-2" : "grid-cols-1"
+          }`}
+        >
+          {program.gallery.slice(1).map((imgSrc, idx) => (
+            <div
+              key={imgSrc}
+              className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-secondary)]"
+            >
+              <img
+                src={assetPath(imgSrc)}
+                alt={`${program.title[locale]} — ${idx + 2}`}
+                className="h-full w-full object-cover"
+              />
+            </div>
+          ))}
+        </div>
       )}
     </div>
   );

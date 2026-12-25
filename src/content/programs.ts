@@ -7,6 +7,7 @@ export interface ProgramItem {
   stage: ProgramStage;
   stageBn: string;
   image: string;
+  gallery?: string[];
   secondaryImage?: string;
   secondaryCaption?: Record<Locale, string>;
   title: Record<Locale, string>;
@@ -22,7 +23,8 @@ export const PROGRAMS: ProgramItem[] = [
     slug: "mobile-hospitals-community-health",
     stage: "Programme",
     stageBn: "কর্মসূচি",
-    image: "/images/program-mobile-health.jpg",
+    image: "/images/1.jpeg",
+    gallery: ["/images/1.jpeg", "/images/2.jpeg"],
     title: {
       en: "Mobile Hospitals & Community Health",
       bn: "ভ্রাম্যমাণ হাসপাতাল ও কমিউনিটি স্বাস্থ্যসেবা",
@@ -62,36 +64,37 @@ export const PROGRAMS: ProgramItem[] = [
     slug: "wash-water-sanitation-hygiene",
     stage: "Programme",
     stageBn: "কর্মসূচি",
-    image: "/images/IMG_1062.JPG",
+    image: "/images/3.JPG",
+    gallery: ["/images/3.JPG", "/images/4.jpeg", "/images/5.JPG"],
     secondaryImage: "/images/IMG_0073.JPG",
     secondaryCaption: {
       en: "Industrial effluent outfall monitoring — citizen-led evidence connecting factory discharge to community water safety.",
       bn: "শিল্পবর্জ্য নির্গমন পর্যবেক্ষণ — কমিউনিটি ও নিরাপদ পানির সুরক্ষায় নাগরিক-নেতৃত্বাধীন তথ্য সংগ্রহ।",
     },
     title: {
-      en: "WASH (Water, Sanitation & Hygiene)",
-      bn: "ওয়াশ (নিরাপদ পানি, স্যানিটেশন ও স্বাস্থ্যবিধি)",
+      en: "Safe Water Supply",
+      bn: "নিরাপদ পানি সরবরাহ",
     },
     summary: {
       en: "Safe drinking water, sanitation, and Menstrual Hygiene Management (MHM) interventions alongside Citizen Scientist water monitoring for communities affected by industrial pollution and scarcity.",
       bn: "শিল্পদূষণ ও পানি সংকটে আক্রান্ত জনগোষ্ঠী ও টেক্সটাইল শ্রমিকদের জন্য নিরাপদ পানি, স্যানিটেশন, ঋতুকালীন স্বাস্থ্যবিধি এবং নাগরিক বিজ্ঞানী ভিত্তিক পানি পর্যবেক্ষণ কার্যক্রম।",
     },
     targetCommunities: {
-      en: "Textile and RMG workers, local schools, and communities across Dhaka and Savar affected by industrial effluent pollution, poor water quality, and scarcity.",
-      bn: "ঢাকা ও সাভার অঞ্চলের শিল্পবর্জ্য দূষণ ও পানি সংকটে ক্ষতিগ্রস্ত টেক্সটাইল ও তৈরি পোশাক শ্রমিক, বিদ্যালয় এবং স্থানীয় জনগোষ্ঠী।",
+      en: "Textile and RMG workers, local schools, and communities across Dhaka, Gazipur, Narayanganj, Cumilla, Habiganj, Jhenaidah, Bogura, Chattogram, and Gaibandha affected by industrial effluent pollution, poor water quality, and scarcity.",
+      bn: "ঢাকা, গাজীপুর, নারায়ণগঞ্জ, কুমিল্লা, হবিগঞ্জ, ঝিনাইদহ, বগুড়া, চট্টগ্রাম ও গাইবান্ধা অঞ্চলের শিল্পদূষণ ও পানি সংকটে ক্ষতিগ্রস্ত টেক্সটাইল ও তৈরি পোশাক শ্রমিক, বিদ্যালয় এবং স্থানীয় জনগোষ্ঠী।",
     },
     deliverables: {
       en: [
-        "Safe drinking water infrastructure including community piped water, reverse osmosis (RO) systems, and rainwater harvesting",
-        "Citizen Scientist water testing and outfall-to-tap evidence tracking in collaboration with Drip by Drip",
-        "Hygiene behavior change communication (BCC/IEC), WASH in Schools, and faecal sludge resource recovery",
-        "Menstrual Hygiene Management (MHM) education, community mobilization, and product distribution",
+        "Piped water supply systems reaching 50,000+ people, including filtration facilities",
+        "Community-based Reverse Osmosis (RO) water treatment plants serving 10,000+ people",
+        "Rainwater harvesting systems providing safe water access to 1,000+ community members",
+        "Citizen Scientist water testing, hygiene education (BCC/IEC), and Menstrual Hygiene Management (MHM) for 20,000+ RMG and textile workers",
       ],
       bn: [
-        "নিরাপদ পানীয় জলের অবকাঠামো — কমিউনিটি পাইপলাইন, রিভার্স অসমোসিস (RO) ও বৃষ্টির পানি সংরক্ষণ",
-        "ড্রিপ বাই ড্রিপ-এর সাথে যৌথভাবে নাগরিক বিজ্ঞানীদের মাধ্যমে পানি ও শিল্পবর্জ্য নির্গমন পর্যবেক্ষণ",
-        "স্বাস্থ্যবিধি আচরণ পরিবর্তন যোগাযোগ (BCC/IEC), বিদ্যালয়ে ওয়াশ এবং বর্জ্য থেকে সম্পদ পুনরুদ্ধার",
-        "ঋতুকালীন স্বাস্থ্যবিধি (MHM) শিক্ষা, কমিউনিটি সচেতনতা ও সুরক্ষা সামগ্রী বিতরণ",
+        "ফিল্ট্রেশন সুবিধাসহ কমিউনিটিভিত্তিক পাইপড ওয়াটার সাপ্লাই সিস্টেম (৫০,০০০+ উপকারভোগী)",
+        "কমিউনিটিভিত্তিক রিভার্স অসমোসিস (RO) ওয়াটার ট্রিটমেন্ট প্ল্যান্ট (১০,০০০+ উপকারভোগী)",
+        "বৃষ্টির পানি সংরক্ষণ (Rainwater Harvesting) ব্যবস্থা (১,০০০+ উপকারভোগী)",
+        "নাগরিক বিজ্ঞানী ভিত্তিক পানি পরীক্ষা এবং ২০,০০০+ পোশাক ও টেক্সটাইল শ্রমিকের জন্য MHM ও স্বাস্থ্যবিধি কার্যক্রম",
       ],
     },
     recognition: {
@@ -108,14 +111,15 @@ export const PROGRAMS: ProgramItem[] = [
     stage: "Pilot",
     stageBn: "পাইলট",
     image: "/images/IMG_6151.JPG",
+    gallery: ["/images/IMG_6151.JPG", "/images/6.JPG", "/images/7.JPG"],
     secondaryImage: "/images/IMG_6274.JPG",
     secondaryCaption: {
       en: "Seasonal agricultural and rural livelihood cycles supported through flexible, non-predatory repayment terms.",
       bn: "মৌসুমি কৃষি ও গ্রামীণ জীবিকার আয়ের চক্রের সাথে সামঞ্জস্যপূর্ণ নমনীয় ও কল্যাণমুখী ঋণ পরিশোধ ব্যবস্থা।",
     },
     title: {
-      en: "Soft Microfinance",
-      bn: "সফট মাইক্রোফাইন্যান্স (কল্যাণমুখী ক্ষুদ্রঋণ)",
+      en: "Inclusive Finance",
+      bn: "অন্তর্ভুক্তিমূলক অর্থায়ন",
     },
     summary: {
       en: "An empathetic, welfare-centered financing model coined by ATM Ridwanul Haque—capped at single-digit variable service fees (up to 8%) with zero compound interest and social trust guarantees.",
@@ -150,7 +154,8 @@ export const PROGRAMS: ProgramItem[] = [
     slug: "women-led-enterprise-circularity",
     stage: "Programme Design",
     stageBn: "পরিকল্পনা পর্যায়",
-    image: "/images/program-circularity.jpg",
+    image: "/images/8.jpeg",
+    gallery: ["/images/8.jpeg", "/images/9.JPG", "/images/10.jpeg"],
     title: {
       en: "Women-Led Enterprise & Circularity",
       bn: "নারী-নেতৃত্বাধীন উদ্যোগ ও সার্কুলারিটি",

@@ -14,19 +14,19 @@ export function PublicationsPreviewSection() {
 
   return (
     <section className="border-b border-[var(--border)] bg-[var(--surface-primary)] py-16 lg:py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full px-5 sm:px-8 lg:w-[76%] lg:max-w-[1680px] lg:px-0">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div className="space-y-2">
-            <h2 className="text-2xl font-bold tracking-[-0.02em] text-[var(--text-primary)]">
+          <div className="space-y-2.5">
+            <h2 className="text-4xl font-bold tracking-[0.005em] text-[var(--text-primary)] sm:text-[2.625rem] lg:text-[2.875rem] leading-[1.08]">
               {t.landing.publications.heading}
             </h2>
-            <p className="text-base text-[var(--text-muted)]">
+            <p className="text-[1.125rem] text-[var(--text-muted)]">
               {t.landing.publications.subtitle}
             </p>
           </div>
           <Link
             href="/publications"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--accent)] hover:underline whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 text-base font-medium text-[var(--accent)] hover:underline whitespace-nowrap"
           >
             {t.landing.publications.viewAll}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -54,10 +54,10 @@ export function PublicationsPreviewSection() {
                   <div className="text-sm font-medium text-[var(--accent)]">
                     {item.source[locale]} · {item.date[locale]}
                   </div>
-                  <h3 className="text-lg font-semibold leading-snug text-[var(--text-primary)]">
+                  <h3 className="text-xl font-semibold leading-snug text-[var(--text-primary)]">
                     {item.title[locale]}
                   </h3>
-                  <p className="text-sm leading-relaxed text-[var(--text-muted)]">
+                  <p className="text-[1.05rem] leading-[1.6] text-[var(--text-muted)]">
                     {item.excerpt[locale]}
                   </p>
                 </div>
