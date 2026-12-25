@@ -12,17 +12,17 @@ export function LanguageSwitcher({ tone = "light" }: LanguageSwitcherProps) {
 
   const wrapperClasses =
     tone === "dark"
-      ? "border-white/25 bg-white/10"
+      ? "border-white/25 bg-[#0E1C18]/45 backdrop-blur-sm"
       : "border-[var(--border)] bg-[var(--surface-secondary)]";
 
   const getBtnClasses = (active: boolean) => {
     if (tone === "dark") {
       return active
-        ? "bg-white text-[var(--text-primary)]"
+        ? "bg-[#0C4F43] text-white"
         : "text-white/80 hover:text-white";
     }
     return active
-      ? "bg-white text-[var(--text-primary)] shadow-xs"
+      ? "bg-[var(--accent)] text-white shadow-xs"
       : "text-[var(--text-muted)] hover:text-[var(--text-primary)]";
   };
 
@@ -30,13 +30,13 @@ export function LanguageSwitcher({ tone = "light" }: LanguageSwitcherProps) {
     <div
       role="group"
       aria-label="Language switcher"
-      className={`inline-flex items-center rounded-sm border p-0.5 text-sm transition-colors duration-200 ${wrapperClasses}`}
+      className={`inline-flex items-center gap-0.5 rounded-full border p-1 text-sm transition-colors duration-200 ${wrapperClasses}`}
     >
       <button
         type="button"
         onClick={() => setLocale("en")}
         aria-pressed={locale === "en"}
-        className={`rounded-[2px] px-2.5 py-1 font-medium transition-colors duration-200 cursor-pointer ${getBtnClasses(
+        className={`rounded-full px-3 py-1 text-[13px] font-semibold tracking-[0.04em] transition-colors duration-200 cursor-pointer ${getBtnClasses(
           locale === "en"
         )}`}
       >
@@ -46,7 +46,7 @@ export function LanguageSwitcher({ tone = "light" }: LanguageSwitcherProps) {
         type="button"
         onClick={() => setLocale("bn")}
         aria-pressed={locale === "bn"}
-        className={`rounded-[2px] px-2.5 py-1 font-medium transition-colors duration-200 cursor-pointer ${getBtnClasses(
+        className={`rounded-full px-3 py-1 text-[13px] font-semibold transition-colors duration-200 cursor-pointer ${getBtnClasses(
           locale === "bn"
         )}`}
       >

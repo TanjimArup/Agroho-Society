@@ -25,24 +25,24 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-y-0 left-0 hidden w-[64%] bg-gradient-to-r from-[#0E1C18]/80 via-[#0E1C18]/35 to-transparent sm:block"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-10 pt-24 sm:px-6 sm:pb-12 lg:px-8 lg:pb-14">
-        <div className="editorial-rise max-w-xl space-y-4 lg:max-w-[36rem]">
+      <div className="relative z-10 mx-auto w-full px-5 pb-12 pt-24 sm:px-8 sm:pb-14 lg:w-[76%] lg:max-w-[1680px] lg:px-0 lg:pb-16">
+        <div className="editorial-rise max-w-2xl space-y-5 lg:max-w-[44rem]">
           <h1
-            className={`text-3xl font-bold text-white sm:text-4xl lg:text-[3.125rem] ${
+            className={`text-5xl font-bold text-white sm:text-6xl lg:text-[4.25rem] ${
               locale === "bn"
-                ? "leading-[1.24] tracking-[-0.015em]"
-                : "leading-[1.08] tracking-[-0.025em]"
+                ? "leading-[1.22] tracking-[-0.015em]"
+                : "leading-[1.02] tracking-[-0.01em]"
             }`}
           >
             {t.landing.hero.title}
           </h1>
-          <p className="max-w-md text-sm leading-relaxed text-[#E3EBE8]/95 sm:text-base">
+          <p className="max-w-xl text-base leading-relaxed text-[#E3EBE8]/95 sm:text-[1.2rem]">
             {t.landing.hero.subtitle}
           </p>
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
               href="/donate"
-              className="inline-flex h-11 items-center justify-center gap-2 rounded-sm bg-[#F9F8F6] px-6 text-sm font-medium text-[#0E1C18] transition-colors duration-200 hover:bg-[#EFECE6] sm:text-base"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-sm bg-[#F9F8F6] px-6 text-sm font-medium text-[#0E1C18] transition-colors duration-200 hover:bg-[#0C4F43] hover:text-white sm:text-base"
             >
               {t.landing.hero.primaryCta}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

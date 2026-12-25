@@ -16,8 +16,8 @@ export const FAQ_ITEMS: FaqItem[] = [
       bn: "আগ্রহ সোসাইটি কোথায় কাজ করে?",
     },
     answer: {
-      en: "Agroho Society was founded in 2018 and is headquartered at Shyamoli, Dhaka, Bangladesh. Our active RMG and community programmes operate across Dhaka, Gazipur, and Narayanganj (including Rupganj and Savar), backed by leadership field experience across 63 of 64 districts.",
-      bn: "আগ্রহ সোসাইটি ২০১৮ সালে প্রতিষ্ঠিত এবং ঢাকার শ্যামলীতে অবস্থিত। আমাদের সক্রিয় পোশাক শ্রমিক ও কমিউনিটি কর্মসূচি ঢাকা, গাজীপুর ও নারায়ণগঞ্জ (রূপগঞ্জ ও সাভারসহ) জুড়ে পরিচালিত হয়, যার পেছনে দেশের ৬৪ জেলার মধ্যে ৬৩ জেলায় মাঠ পর্যায়ের কাজের অভিজ্ঞতা রয়েছে।",
+      en: "Agroho Society was founded in 2018 and is headquartered at Shyamoli, Dhaka, Bangladesh. With 50+ staff and 500+ volunteers, our programmes operate across Dhaka, Gazipur, Narayanganj, Cumilla, Habiganj, Jhenaidah, Bogura, Chattogram, and Gaibandha.",
+      bn: "আগ্রহ সোসাইটি ২০১৮ সালে প্রতিষ্ঠিত এবং ঢাকার শ্যামলীতে অবস্থিত। ৫০+ কর্মী ও ৫০০+ স্বেচ্ছাসেবকের মাধ্যমে আমাদের কর্মসূচি ঢাকা, গাজীপুর, নারায়ণগঞ্জ, কুমিল্লা, হবিগঞ্জ, ঝিনাইদহ, বগুড়া, চট্টগ্রাম ও গাইবান্ধা জুড়ে পরিচালিত হয়।",
     },
   },
   {
@@ -28,8 +28,8 @@ export const FAQ_ITEMS: FaqItem[] = [
       bn: "চারটি মূল কর্মক্ষেত্র কী কী?",
     },
     answer: {
-      en: "Mobile Hospitals & Community Health (Programme), WASH — Water, Sanitation & Hygiene (Programme), Soft Microfinance (Pilot), and Women-Led Enterprise & Circularity (Programme Design).",
-      bn: "ভ্রাম্যমাণ হাসপাতাল ও কমিউনিটি স্বাস্থ্যসেবা (কর্মসূচি), ওয়াশ — নিরাপদ পানি, স্যানিটেশন ও স্বাস্থ্যবিধি (কর্মসূচি), সফট মাইক্রোফাইন্যান্স (পাইলট) এবং নারী-নেতৃত্বাধীন উদ্যোগ ও সার্কুলারিটি (পরিকল্পনা পর্যায়)।",
+      en: "Mobile Hospitals & Community Health (Programme), Safe Water Supply (Programme), Inclusive Finance (Pilot), and Women-Led Enterprise & Circularity (Programme Design).",
+      bn: "ভ্রাম্যমাণ হাসপাতাল ও কমিউনিটি স্বাস্থ্যসেবা (কর্মসূচি), নিরাপদ পানি সরবরাহ (কর্মসূচি), অন্তর্ভুক্তিমূলক অর্থায়ন (পাইলট) এবং নারী-নেতৃত্বাধীন উদ্যোগ ও সার্কুলারিটি (পরিকল্পনা পর্যায়)।",
     },
   },
   {

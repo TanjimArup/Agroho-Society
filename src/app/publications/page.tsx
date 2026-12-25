@@ -5,6 +5,7 @@ import { ExternalLink } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { PUBLICATIONS, type PublicationCategory } from "@/content/publications";
 import { assetPath } from "@/lib/assets";
+import { FeaturedMagazineBanner } from "@/components/publications/FeaturedMagazineBanner";
 
 export default function PublicationsPage() {
   const { locale, t } = useLanguage();
@@ -32,6 +33,8 @@ export default function PublicationsPage() {
           {t.pages.publications.subtitle}
         </p>
       </div>
+
+      <FeaturedMagazineBanner />
 
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div

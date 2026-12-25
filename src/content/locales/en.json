@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "Agroho Society",
-    "shortTagline": "Grassroots health, WASH, and inclusive finance in Bangladesh",
+    "shortTagline": "Grassroots health, safe water supply, and inclusive finance in Bangladesh",
     "headquarters": "Shyamoli, Dhaka, Bangladesh",
     "founderLabel": "Founder & CEO: ATM Ridwanul Haque",
     "founderPortfolioUrl": "https://atmridwanulhaque.com"
@@ -19,14 +19,14 @@
     "menuClose": "Close menu"
   },
   "footer": {
-    "missionSummary": "Established in 2018 in Dhaka, Agroho Society is a multidisciplinary non-profit advancing grassroots healthcare, WASH, soft microfinance, and women-led circular enterprise.",
+    "missionSummary": "Established in 2018 in Dhaka, Agroho Society is a multidisciplinary non-profit advancing grassroots healthcare, safe water supply, inclusive finance, and women-led circular enterprise.",
     "navigationHeading": "Explore",
     "programsHeading": "Core Programs",
     "contactHeading": "Dhaka Office",
     "addressPlaceholder": "13/15, 3rd Floor, Road No 2, Shyamoli, Dhaka 1207, Bangladesh",
     "emailPlaceholder": "hello.agroho@gmail.com",
     "phonePlaceholder": "0241025895",
-    "registrationPlaceholder": "Est. 2018 · Dhaka, Bangladesh",
+    "registrationPlaceholder": "RJSC Reg. No. S-12935/2018 · Est. 2018 · Dhaka",
     "getInvolvedLink": "Volunteer or Partner",
     "donateLink": "Support Our Work",
     "copyright": "Agroho Society. All rights reserved.",
@@ -35,23 +35,24 @@
   "landing": {
     "hero": {
       "title": "Community health, clean water, and dignified livelihoods.",
-      "subtitle": "Grassroots care, WASH, welfare finance, and women-led enterprise across Dhaka and Bangladesh.",
+      "subtitle": "Grassroots care, safe water supply, inclusive finance, and women-led enterprise across Dhaka and Bangladesh.",
       "primaryCta": "Donate",
       "secondaryCta": "Explore Programs",
       "mediaCaption": "Community artisan and livelihood outreach in Bangladesh"
     },
     "metrics": {
-      "heading": "Field reach and baseline",
+      "heading": "Verified cumulative reach",
+      "coverageNote": "Across Dhaka, Gazipur, Narayanganj, Cumilla, Habiganj, Jhenaidah, Bogura, Chattogram, and Gaibandha — including 50,000+ via piped water, 10,000+ via RO plants, and 1,000+ via rainwater harvesting.",
       "items": [
-        { "label": "Founded in Dhaka", "value": "2018" },
-        { "label": "Core programmes", "value": "4" },
-        { "label": "Staff & volunteers", "value": "50+" },
-        { "label": "Districts leadership reach", "value": "63 / 64" }
+        { "label": "Patients served by mobile hospitals", "value": "500,000+" },
+        { "label": "Safe drinking water beneficiaries", "value": "61,000+" },
+        { "label": "RMG & textile workers (MHM & safe water)", "value": "20,000+" },
+        { "label": "Households via inclusive financing", "value": "3,000+" }
       ]
     },
     "aboutFounder": {
       "heading": "Grounded in local trust and practical solidarity",
-      "description": "Founded in 2018 in Dhaka by ATM Ridwanul Haque—bringing 15+ years of development leadership across BRAC WASH and global forums—Agroho Society unites award-winning mobile clinics, clean water, soft microfinance, and women-led circularity.",
+      "description": "Founded in 2018 in Dhaka by ATM Ridwanul Haque—bringing 15+ years of development leadership across BRAC WASH and global forums—Agroho Society unites award-winning mobile clinics, safe water supply, inclusive finance, and women-led circularity.",
       "cta": "Read our story",
       "portraitCaption": "ATM Ridwanul Haque — Founder & CEO, Agroho Society"
     },
@@ -127,12 +128,12 @@
       "title": "About Agroho Society",
       "subtitle": "Founded in 2018 in Dhaka, advancing development that protects dignity, fosters self-reliance, and builds possibility.",
       "storyHeading": "Our story & milestones",
-      "storyPlaceholder": "Founded in 2018 in Dhaka by ATM Ridwanul Haque, Agroho Society integrates grassroots healthcare, WASH, ethical microfinance, and environmental circularity rather than isolated short-term fixes.",
+      "storyPlaceholder": "Founded in 2018 in Dhaka by ATM Ridwanul Haque with a team of 50+ staff and 500+ volunteers, Agroho Society integrates grassroots healthcare, safe water supply, inclusive finance, and environmental circularity rather than isolated short-term fixes.",
       "milestones": [
         "Launched the award-winning Mobile Hospital Program for garment (RMG) workers across Dhaka, Gazipur, and Narayanganj (Silver & Bronze Awards, Bangladesh Brand Forum).",
         "Delivered Clean Water & WASH projects for textile workers and communities facing industrial water pollution, including Citizen Scientist training with Drip by Drip.",
         "Implemented Menstrual Hygiene Management (MHM) education, product distribution, and community mobilization.",
-        "Initiated Plastic-Waste Recycling & Women's Entrepreneurship alongside field piloting of Soft Microfinance in Rupganj, Narayanganj."
+        "Initiated Plastic-Waste Recycling & Women's Entrepreneurship alongside field piloting of Inclusive Finance in Rupganj, Narayanganj."
       ],
       "partnersHeading": "Collaborations & sector coordination",
       "partnersBody": "Strategic partnerships with Drip by Drip, ACI Bangladesh, Unilever, and Stanley Stella, alongside broader WASH and development coordination with charity: water, IRC, World Toilet Organization, LIXIL, UNICEF, and iDE.",
@@ -146,12 +147,12 @@
         "Bachelor of Social Science (Honors) — University Scholarship, Jahangirnagar University (2008)"
       ],
       "founderForums": "Represented Bangladesh and Agroho Society at international forums in Thailand (2022), India (2017 & 2019), Sweden (World Water Week, 2018), Sri Lanka (2016), and Malaysia (World Toilet Organization Congress, 2015).",
-      "governanceHeading": "Governance & transparency",
-      "governancePlaceholder": "Established in 2018 in Dhaka, Bangladesh with a team of 50+ multidisciplinary staff and volunteers. Formal NGO registration credentials, annual audit disclosures, and a transparency fund-allocation hub will be published here."
+      "governanceHeading": "Governance, legal verification & transparency",
+      "governancePlaceholder": "Registered under the Societies Registration Act, 1860 with the Registrar of Joint Stock Companies and Firms (RJSC), Government of the People's Republic of Bangladesh (Registration No. S-12935/2018). Agroho Society is eligible to receive grants, donations, and contributions from local and international donors, subject to applicable laws and regulatory requirements in Bangladesh. We undergo an independent annual financial audit by an audit firm enlisted with the Government of Bangladesh and maintain duly audited financial statements and governance documentation for public disclosure."
     },
     "programs": {
       "title": "Programs & Initiatives",
-      "subtitle": "Mobile Hospitals, WASH, Soft Microfinance, and Women-Led Enterprise & Circularity.",
+      "subtitle": "Mobile Hospitals, Safe Water Supply, Inclusive Finance, and Women-Led Enterprise & Circularity.",
       "allStages": "All stages",
       "fundCta": "Support This Programme",
       "backToPrograms": "Back to all programs",
