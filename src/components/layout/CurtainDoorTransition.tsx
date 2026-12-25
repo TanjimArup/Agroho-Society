@@ -2,6 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
+import { BASE_PATH } from "@/lib/assets";
 
 type DoorPhase = "idle" | "closing" | "closed" | "opening";
 
@@ -108,8 +109,16 @@ export function CurtainDoorTransition() {
       event.preventDefault();
       event.stopPropagation();
 
-      const destination = `${url.pathname}${url.search}${url.hash}`;
-      pendingPathRef.current = url.pathname;
+      const normalizedBase = BASE_PATH.replace(/\/$/, "");
+      const routePath =
+        normalizedBase &&
+        (url.pathname === normalizedBase ||
+          url.pathname.startsWith(`${normalizedBase}/`))
+          ? url.pathname.slice(normalizedBase.length) || "/"
+          : url.pathname;
+
+      const destination = `${routePath}${url.search}${url.hash}`;
+      pendingPathRef.current = routePath;
 
       clearTimers();
       setPhase("closing");
