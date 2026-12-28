@@ -6,6 +6,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { PUBLICATIONS, type PublicationCategory } from "@/content/publications";
 import { assetPath } from "@/lib/assets";
 import { FeaturedMagazineBanner } from "@/components/publications/FeaturedMagazineBanner";
+import { ScrollImageReveal, ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export default function PublicationsPage() {
   const { locale, t } = useLanguage();
@@ -50,7 +51,7 @@ export default function PublicationsPage() {
               onClick={() => setTab(key)}
               className={`rounded-[2px] px-3 py-1.5 font-medium transition-colors duration-200 cursor-pointer ${
                 tab === key
-                  ? "bg-white text-[var(--text-primary)] shadow-xs"
+                  ? "bg-[var(--surface-primary)] text-[var(--text-primary)] shadow-xs"
                   : "text-[var(--text-muted)] hover:text-[var(--text-primary)]"
               }`}
             >
@@ -64,7 +65,7 @@ export default function PublicationsPage() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={t.pages.publications.searchPlaceholder}
-          className="w-full sm:w-72 rounded-sm border border-[var(--border-strong)] bg-white px-3.5 py-2 text-sm text-[var(--text-primary)] focus:border-[var(--accent)] focus:outline-none"
+          className="w-full sm:w-72 rounded-sm border border-[var(--border-strong)] bg-[var(--surface-primary)] px-3.5 py-2 text-sm text-[var(--text-primary)] focus:border-[var(--accent)] focus:outline-none"
         />
       </div>
 
@@ -74,45 +75,61 @@ export default function PublicationsPage() {
         </div>
       ) : (
         <div className="grid divide-y divide-[var(--border)] border-y border-[var(--border)] md:grid-cols-2 lg:grid-cols-3 md:divide-x">
-          {filtered.map((item) => {
+          {filtered.map((item, idx) => {
             const hasExternal = item.urlPlaceholder !== "#";
-            return (
+            const inner = (
+              <>
+                <div className="space-y-3">
+                  {item.image && (
+                    <ScrollImageReveal
+                      src={assetPath(item.image)}
+                      alt={item.title[locale]}
+                      className="aspect-[16/10] w-full bg-[var(--surface-secondary)]"
+                      imgClassName="h-full w-full object-cover transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
+                      tilt={idx % 2 === 0 ? -3.5 : 3.5}
+                      windowInset={[14, 10]}
+                      windowRadius={8}
+                      parallaxRange={5}
+                    />
+                  )}
+                  <ScrollReveal yOffset={14} clipBottom={6} className="space-y-3">
+                    <div className="text-sm font-medium text-[var(--accent)]">
+                      {item.source[locale]} · {item.date[locale]}
+                    </div>
+                    <h2 className="text-lg font-bold leading-snug text-[var(--text-primary)] transition-colors duration-200 group-hover:text-[var(--accent)]">
+                      {item.title[locale]}
+                    </h2>
+                    <p className="text-sm leading-relaxed text-[var(--text-muted)]">
+                      {item.excerpt[locale]}
+                    </p>
+                  </ScrollReveal>
+                </div>
+
+                {hasExternal && (
+                  <span className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--accent)]">
+                    {t.pages.publications.readMore}
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </span>
+                )}
+              </>
+            );
+
+            return hasExternal ? (
+              <a
+                key={item.id}
+                href={item.urlPlaceholder}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex flex-col justify-between gap-4 p-6 transition-colors duration-200 hover:bg-[var(--surface-secondary)]/55 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[var(--accent)]"
+              >
+                {inner}
+              </a>
+            ) : (
               <article
                 key={item.id}
                 className="flex flex-col justify-between gap-4 p-6"
               >
-                <div className="space-y-3">
-                  {item.image && (
-                    <div className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-secondary)]">
-                      <img
-                        src={assetPath(item.image)}
-                        alt={item.title[locale]}
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                  )}
-                  <div className="text-sm font-medium text-[var(--accent)]">
-                    {item.source[locale]} · {item.date[locale]}
-                  </div>
-                  <h2 className="text-lg font-bold leading-snug text-[var(--text-primary)]">
-                    {item.title[locale]}
-                  </h2>
-                  <p className="text-sm leading-relaxed text-[var(--text-muted)]">
-                    {item.excerpt[locale]}
-                  </p>
-                </div>
-
-                {hasExternal && (
-                  <a
-                    href={item.urlPlaceholder}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--accent)] hover:underline"
-                  >
-                    {t.pages.publications.readMore}
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                  </a>
-                )}
+                {inner}
               </article>
             );
           })}

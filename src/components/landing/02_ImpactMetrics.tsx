@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Calendar, Layers, MapPin, Users } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { CountUpStat, ScrollReveal, TypingHeadline } from "@/components/ui/ScrollReveal";
 
 const METRIC_ICONS = [Calendar, Layers, Users, MapPin] as const;
 
@@ -18,20 +19,21 @@ export function ImpactMetricsSection() {
       className="border-b border-[var(--border)] bg-[var(--surface-secondary)] py-14 lg:py-20"
     >
       <div className="mx-auto w-full px-5 sm:px-8 lg:w-[76%] lg:max-w-[1680px] lg:px-0">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+        <ScrollReveal className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
           <h2
             id="impact-metrics-heading"
-            className={`text-4xl font-bold text-[var(--text-primary)] sm:text-[2.625rem] lg:text-[2.875rem] ${
+            className={`text-xl font-bold text-[var(--text-primary)] sm:text-2xl lg:text-[1.75rem] ${
               isBn
                 ? "leading-[1.22] tracking-[-0.01em]"
                 : "leading-[1.08] tracking-[0.005em]"
             }`}
           >
-            {t.landing.metrics.heading}
+            <TypingHeadline text={t.landing.metrics.heading} />
           </h2>
-        </div>
+        </ScrollReveal>
 
-        <div className="mt-8 grid overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--surface-primary)] divide-y divide-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4">
+        <ScrollReveal clipBottom={0} yOffset={16} className="mt-8">
+        <div className="grid overflow-hidden rounded-lg border border-[var(--border)] bg-[var(--surface-primary)] divide-y divide-[var(--border)] sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4">
           {t.landing.metrics.items.map((item, index) => {
             const Icon = METRIC_ICONS[index] ?? Layers;
             const isActive = activeIndex === index;
@@ -59,14 +61,14 @@ export function ImpactMetricsSection() {
                     className={`tabular-nums font-bold tracking-[-0.03em] transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-0.5 group-active:translate-y-0 ${
                       isBn
                         ? "text-3xl leading-[1.22] lg:text-[2.5rem]"
-                        : "font-['Lora',Georgia,serif] text-4xl leading-[1.08] lg:text-[2.85rem]"
+                        : "text-2xl leading-[1.08] lg:text-[2rem]"
                     } ${
                       isActive
                         ? "text-[var(--surface-primary)] -translate-y-0.5"
                         : "text-[var(--accent)]"
                     }`}
                   >
-                    {item.value}
+                    <CountUpStat value={item.value} isBn={isBn} />
                   </span>
                   <Icon
                     aria-hidden="true"
@@ -101,10 +103,13 @@ export function ImpactMetricsSection() {
             );
           })}
         </div>
+        </ScrollReveal>
 
-        <p className="mt-5 max-w-[78ch] text-base leading-relaxed text-[var(--text-muted)]">
-          {t.landing.metrics.coverageNote}
-        </p>
+        <ScrollReveal yOffset={16} clipBottom={0}>
+          <p className="mt-5 max-w-[78ch] text-base leading-relaxed text-[var(--text-muted)]">
+            {t.landing.metrics.coverageNote}
+          </p>
+        </ScrollReveal>
       </div>
     </section>
   );

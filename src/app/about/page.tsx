@@ -3,6 +3,7 @@
 import React from "react";
 import { useLanguage } from "@/context/LanguageContext";
 import { assetPath } from "@/lib/assets";
+import { ScrollImageReveal, ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export default function AboutPage() {
   const { locale, t } = useLanguage();
@@ -27,19 +28,23 @@ export default function AboutPage() {
         </div>
 
         <figure className="space-y-2.5 lg:col-span-5">
-          <div className="aspect-[3/4] w-full overflow-hidden bg-[var(--surface-secondary)]">
-            <img
-              src={assetPath("/images/CEO.jpeg")}
-              alt={t.landing.aboutFounder.portraitCaption}
-              className="h-full w-full object-cover object-top"
-            />
-          </div>
+          <ScrollImageReveal
+            src={assetPath("/images/CEO.jpeg")}
+            alt={t.landing.aboutFounder.portraitCaption}
+            className="aspect-[3/4] w-full bg-[var(--surface-secondary)]"
+            imgClassName="h-full w-full object-cover object-top"
+            tilt={-3.5}
+            windowInset={[12, 9]}
+            windowRadius={10}
+            parallaxRange={5}
+          />
           <figcaption className="text-sm text-[var(--text-muted)]">
             {t.landing.aboutFounder.portraitCaption}
           </figcaption>
         </figure>
       </div>
 
+      <ScrollReveal yOffset={24} clipBottom={0}>
       <div className="grid gap-10 border-b border-[var(--border)] pb-12 md:grid-cols-2">
         <div className="space-y-4">
           <h2 className="text-xl font-bold text-[var(--text-primary)]">
@@ -99,28 +104,34 @@ export default function AboutPage() {
           </div>
         </div>
       </div>
+      </ScrollReveal>
 
       <figure className="space-y-3 border-b border-[var(--border)] pb-12">
-        <div className="aspect-[16/9] w-full overflow-hidden bg-[var(--surface-secondary)]">
-          <img
-            src={assetPath("/images/founder-dhaka-field.JPG")}
-            alt={t.pages.about.communityCaption}
-            className="h-full w-full object-cover object-center"
-          />
-        </div>
+        <ScrollImageReveal
+          src={assetPath("/images/founder-dhaka-field.JPG")}
+          alt={t.pages.about.communityCaption}
+          className="aspect-[16/9] w-full bg-[var(--surface-secondary)]"
+          imgClassName="h-full w-full object-cover object-center"
+          tilt={3.5}
+          windowInset={[15, 11]}
+          windowRadius={10}
+          parallaxRange={6}
+        />
         <figcaption className="text-sm text-[var(--text-muted)]">
           {t.pages.about.communityCaption}
         </figcaption>
       </figure>
 
-      <div className="rounded-sm border border-[var(--border)] bg-[var(--surface-secondary)] p-8">
-        <h2 className="text-xl font-bold text-[var(--text-primary)]">
-          {t.pages.about.governanceHeading}
-        </h2>
-        <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-[var(--text-muted)]">
-          {t.pages.about.governancePlaceholder}
-        </p>
-      </div>
+      <ScrollReveal yOffset={20} clipBottom={0}>
+        <div className="rounded-sm border border-[var(--border)] bg-[var(--surface-secondary)] p-8">
+          <h2 className="text-xl font-bold text-[var(--text-primary)]">
+            {t.pages.about.governanceHeading}
+          </h2>
+          <p className="mt-2 max-w-[65ch] text-base leading-relaxed text-[var(--text-muted)]">
+            {t.pages.about.governancePlaceholder}
+          </p>
+        </div>
+      </ScrollReveal>
     </div>
   );
 }
