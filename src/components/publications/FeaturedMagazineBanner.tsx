@@ -110,8 +110,8 @@ export function FeaturedMagazineBanner() {
         aria-labelledby="featured-magazine-heading"
         className="rounded-sm border border-[var(--border)] bg-[var(--surface-secondary)] p-6 sm:p-8 lg:p-10"
       >
-        <div className="grid items-center gap-8 md:grid-cols-12 lg:gap-12">
-          <div className="md:col-span-5 lg:col-span-4">
+        <div className="grid items-start gap-8 md:grid-cols-12 lg:gap-12">
+          <div className="md:sticky md:top-24 md:col-span-5 lg:col-span-4">
             <button
               type="button"
               onClick={() => setActiveIssue(featured)}
@@ -273,6 +273,7 @@ export function FeaturedMagazineBanner() {
           role="dialog"
           aria-modal="true"
           aria-label={activeIssue.title[locale]}
+          data-lenis-prevent
           onClick={() => setActiveIssue(null)}
           className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1C18]/90 p-3 backdrop-blur-xs sm:p-6"
         >

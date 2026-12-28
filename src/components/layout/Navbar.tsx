@@ -103,12 +103,12 @@ export function Navbar() {
               className="h-full w-full scale-[1.2] object-cover"
             />
           </span>
-          <span className="text-[26px] font-bold tracking-[0.01em] whitespace-nowrap">
+          <span className="text-[18px] font-bold tracking-[-0.02em] whitespace-nowrap">
             {t.brand.name}
           </span>
         </Link>
 
-        <nav aria-label="Main navigation" className="hidden xl:flex items-center gap-8">
+        <nav aria-label="Main navigation" className="hidden xl:flex h-full items-stretch gap-6">
           {navLinks.map((link) => {
             const isActive =
               link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
@@ -116,10 +116,10 @@ export function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`whitespace-nowrap text-[21px] font-semibold tracking-[0.025em] transition-colors duration-200 ${
+                className={`group relative inline-flex h-full items-center whitespace-nowrap text-[13.5px] font-semibold tracking-[0.005em] transition-colors duration-200 ${
                   overHero
                     ? isActive
-                      ? "text-white underline underline-offset-4"
+                      ? "text-white"
                       : "text-white/85 hover:text-white"
                     : isActive
                     ? "text-[var(--accent)]"
@@ -127,6 +127,16 @@ export function Navbar() {
                 }`}
               >
                 {link.label}
+                <span
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute inset-x-0 bottom-0 h-[3px] origin-center transition-transform duration-200 ${
+                    overHero ? "bg-[#38A891]" : "bg-[var(--accent)]"
+                  } ${
+                    isActive
+                      ? "scale-x-100"
+                      : "scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100"
+                  }`}
+                />
               </Link>
             );
           })}
@@ -138,7 +148,7 @@ export function Navbar() {
           <button
             type="button"
             onClick={openVolunteerModal}
-            className={`inline-flex h-10 items-center justify-center rounded-sm border px-4 text-[18px] font-semibold tracking-[0.02em] transition-colors duration-200 cursor-pointer whitespace-nowrap ${
+            className={`inline-flex h-8.5 items-center justify-center rounded-sm border px-3 text-[12.5px] font-semibold transition-colors duration-200 cursor-pointer whitespace-nowrap ${
               overHero
                 ? "border-white/35 bg-transparent text-white hover:bg-white/10"
                 : "border-[var(--border-strong)] bg-transparent text-[var(--text-primary)] hover:bg-[var(--surface-secondary)]"
@@ -148,7 +158,7 @@ export function Navbar() {
           </button>
           <Link
             href="/donate"
-            className={`inline-flex h-10 items-center justify-center rounded-sm px-5 text-[18px] font-bold uppercase tracking-[0.03em] transition-colors duration-200 whitespace-nowrap ${
+            className={`inline-flex h-8.5 items-center justify-center rounded-sm px-3.5 text-[12.5px] font-bold uppercase tracking-[0.03em] transition-colors duration-200 whitespace-nowrap ${
               overHero
                 ? "bg-white text-[#0E1C18] hover:bg-[#0C4F43] hover:text-white"
                 : "bg-[var(--accent)] text-white hover:bg-[var(--accent-hover)]"

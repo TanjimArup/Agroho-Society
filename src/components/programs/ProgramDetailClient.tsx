@@ -6,6 +6,7 @@ import { ArrowLeft } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { PROGRAMS } from "@/content/programs";
 import { assetPath } from "@/lib/assets";
+import { ScrollImageReveal, ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export function ProgramDetailClient({ slug }: { slug: string }) {
   const { locale, t } = useLanguage();
@@ -43,14 +44,17 @@ export function ProgramDetailClient({ slug }: { slug: string }) {
         </p>
       </div>
 
-      <div className="aspect-[16/9] w-full overflow-hidden bg-[var(--surface-secondary)]">
-        <img
-          src={assetPath(program.image)}
-          alt={program.title[locale]}
-          className="h-full w-full object-cover"
-        />
-      </div>
+      <ScrollImageReveal
+        src={assetPath(program.image)}
+        alt={program.title[locale]}
+        className="aspect-[16/9] w-full bg-[var(--surface-secondary)]"
+        tilt={-3.5}
+        windowInset={[14, 10]}
+        windowRadius={10}
+        parallaxRange={6}
+      />
 
+      <ScrollReveal yOffset={24} clipBottom={0}>
       <div className="grid gap-8 rounded-sm border border-[var(--border)] bg-[var(--surface-secondary)] p-6 sm:p-8 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-7">
           <div className="space-y-2">
@@ -99,6 +103,7 @@ export function ProgramDetailClient({ slug }: { slug: string }) {
           </div>
         </div>
       </div>
+      </ScrollReveal>
 
       {program.gallery && program.gallery.length > 1 && (
         <div
@@ -107,16 +112,16 @@ export function ProgramDetailClient({ slug }: { slug: string }) {
           }`}
         >
           {program.gallery.slice(1).map((imgSrc, idx) => (
-            <div
+            <ScrollImageReveal
               key={imgSrc}
-              className="aspect-[16/10] w-full overflow-hidden bg-[var(--surface-secondary)]"
-            >
-              <img
-                src={assetPath(imgSrc)}
-                alt={`${program.title[locale]} — ${idx + 2}`}
-                className="h-full w-full object-cover"
-              />
-            </div>
+              src={assetPath(imgSrc)}
+              alt={`${program.title[locale]} — ${idx + 2}`}
+              className="aspect-[16/10] w-full bg-[var(--surface-secondary)]"
+              tilt={idx % 2 === 0 ? 3.5 : -3.5}
+              windowInset={[15, 11]}
+              windowRadius={10}
+              parallaxRange={6}
+            />
           ))}
         </div>
       )}

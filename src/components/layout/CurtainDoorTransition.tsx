@@ -6,10 +6,14 @@ import { BASE_PATH } from "@/lib/assets";
 
 type DoorPhase = "idle" | "closing" | "closed" | "opening";
 
-const CLOSE_MS = 400;
-const SETTLE_MS = 60;
-const OPEN_MS = 520;
-const FALLBACK_OPEN_MS = 1600;
+const CLOSE_MS = 280;
+const OPEN_MS = 400;
+const FALLBACK_OPEN_MS = 950;
+
+function normalizePath(path: string): string {
+  if (!path || path === "/") return "/";
+  return path.replace(/\/+$/, "") || "/";
+}
 
 export function CurtainDoorTransition() {
   const router = useRouter();
@@ -18,6 +22,8 @@ export function CurtainDoorTransition() {
 
   const phaseRef = useRef<DoorPhase>("idle");
   const pendingPathRef = useRef<string | null>(null);
+  const closeDoneRef = useRef(false);
+  const navDoneRef = useRef(false);
   const timersRef = useRef<number[]>([]);
 
   phaseRef.current = phase;
@@ -28,29 +34,34 @@ export function CurtainDoorTransition() {
   };
 
   const triggerOpen = () => {
+    if (phaseRef.current === "opening" || phaseRef.current === "idle") return;
     clearTimers();
     setPhase("opening");
     const doneTimer = window.setTimeout(() => {
       pendingPathRef.current = null;
+      closeDoneRef.current = false;
+      navDoneRef.current = false;
       setPhase("idle");
     }, OPEN_MS);
     timersRef.current.push(doneTimer);
   };
 
-  // Open the doors once the new pathname has rendered behind them.
+  // Mark navigation complete whenever the new pathname renders.
   useEffect(() => {
     if (
-      (phaseRef.current === "closed" || phaseRef.current === "closing") &&
+      (phaseRef.current === "closing" || phaseRef.current === "closed") &&
       pendingPathRef.current &&
-      pathname === pendingPathRef.current
+      normalizePath(pathname) === normalizePath(pendingPathRef.current)
     ) {
-      const settleTimer = window.setTimeout(triggerOpen, SETTLE_MS);
-      timersRef.current.push(settleTimer);
+      navDoneRef.current = true;
+      if (closeDoneRef.current) {
+        triggerOpen();
+      }
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);
 
-  // Intercept internal link clicks so the doors close first, then navigate.
+  // Intercept internal link clicks so navigation begins in parallel with doors closing.
   useEffect(() => {
     const handleClick = (event: MouseEvent) => {
       if (
@@ -90,7 +101,10 @@ export function CurtainDoorTransition() {
       if (url.origin !== window.location.origin) return;
 
       // Ignore links to the exact same page (or same page hash jump).
-      if (url.pathname === window.location.pathname && url.search === window.location.search) {
+      if (
+        normalizePath(url.pathname) === normalizePath(window.location.pathname) &&
+        url.search === window.location.search
+      ) {
         return;
       }
 
@@ -99,7 +113,7 @@ export function CurtainDoorTransition() {
       ).matches;
       if (prefersReduced) return;
 
-      // Already mid-transition: ignore duplicate clicks.
+      // Already mid-transition: let the current transition finish cleanly.
       if (phaseRef.current !== "idle") {
         event.preventDefault();
         event.stopPropagation();
@@ -119,29 +133,45 @@ export function CurtainDoorTransition() {
 
       const destination = `${routePath}${url.search}${url.hash}`;
       pendingPathRef.current = routePath;
+      closeDoneRef.current = false;
+      navDoneRef.current = false;
 
       clearTimers();
       setPhase("closing");
 
-      const pushTimer = window.setTimeout(() => {
-        setPhase("closed");
-        router.push(destination);
+      // Start route navigation immediately so page loads IN PARALLEL with the closing animation.
+      router.push(destination);
 
-        // Safety fallback so doors always reopen even if navigation stalls.
-        const fallbackTimer = window.setTimeout(() => {
-          if (phaseRef.current === "closed" || phaseRef.current === "closing") {
-            triggerOpen();
-          }
-        }, FALLBACK_OPEN_MS);
-        timersRef.current.push(fallbackTimer);
+      const closeTimer = window.setTimeout(() => {
+        closeDoneRef.current = true;
+        if (navDoneRef.current) {
+          triggerOpen();
+        } else {
+          setPhase("closed");
+        }
       }, CLOSE_MS);
 
-      timersRef.current.push(pushTimer);
+      // Guaranteed safety fallback so doors never stay stuck closed.
+      const fallbackTimer = window.setTimeout(() => {
+        if (phaseRef.current === "closed" || phaseRef.current === "closing") {
+          triggerOpen();
+        }
+      }, FALLBACK_OPEN_MS);
+
+      timersRef.current.push(closeTimer, fallbackTimer);
+    };
+
+    const handlePopState = () => {
+      if (phaseRef.current !== "idle") {
+        triggerOpen();
+      }
     };
 
     document.addEventListener("click", handleClick, true);
+    window.addEventListener("popstate", handlePopState);
     return () => {
       document.removeEventListener("click", handleClick, true);
+      window.removeEventListener("popstate", handlePopState);
       clearTimers();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps

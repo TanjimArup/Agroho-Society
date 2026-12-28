@@ -37,7 +37,7 @@ export const PUBLICATIONS: PublicationItem[] = [
     id: "pub-2",
     category: "blog",
     featured: true,
-    image: "/images/IMG_6306.JPG",
+    image: "/images/ashd.JPG",
     source: { en: "Daily Sun", bn: "ডেইলি সান" },
     date: { en: "Jul 1, 2025", bn: "১ জুলাই ২০২৫" },
     title: {
@@ -54,7 +54,7 @@ export const PUBLICATIONS: PublicationItem[] = [
     id: "pub-3",
     category: "pdf",
     featured: true,
-    image: "/images/IMG_0073.JPG",
+    image: "/images/3.JPG",
     source: { en: "IRC WASH", bn: "আইআরসি ওয়াশ" },
     date: { en: "2015", bn: "২০১৫" },
     title: {

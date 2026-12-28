@@ -86,7 +86,7 @@ export function PageLoader() {
             className={`loader-peel-left text-[#F9F8F6] ${
               isBn
                 ? "text-4xl font-semibold leading-[1.22] tracking-[-0.01em] sm:text-5xl"
-                : "font-['Lora',Georgia,serif] text-4xl font-medium italic leading-[1.08] tracking-[-0.025em] sm:text-5xl lg:text-6xl"
+                : "text-4xl font-semibold leading-[1.1] tracking-[-0.025em] sm:text-5xl lg:text-6xl"
             }`}
           >
             {t.brand.name}

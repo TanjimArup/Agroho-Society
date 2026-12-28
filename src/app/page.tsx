@@ -1,5 +1,6 @@
 import { HeroSection } from "@/components/landing/01_Hero";
 import { ImpactMetricsSection } from "@/components/landing/02_ImpactMetrics";
+import { BangladeshImpactMap } from "@/components/impact/BangladeshImpactMap";
 import { AboutFounderSection } from "@/components/landing/03_AboutFounder";
 import { FeaturedProgramsSection } from "@/components/landing/04_FeaturedPrograms";
 import { PublicationsPreviewSection } from "@/components/landing/06_PublicationsPreview";
@@ -10,6 +11,7 @@ export default function HomePage() {
     <>
       <HeroSection />
       <ImpactMetricsSection />
+      <BangladeshImpactMap />
       <AboutFounderSection />
       <FeaturedProgramsSection />
       <PublicationsPreviewSection />
